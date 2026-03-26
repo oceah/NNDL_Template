@@ -1,5 +1,5 @@
 conda create -y --prefix .conda python=3.12
-conda env create --prefix .conda -f env.yml
+conda env create --prefix .conda -f env/env.yml
 conda activate .conda
 
 # conda env update --prefix .conda -f env.yml --prune
